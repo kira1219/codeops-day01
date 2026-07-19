@@ -1,0 +1,1 @@
+This project contains the Day 1 CodeOps terminal and Git exercises.
